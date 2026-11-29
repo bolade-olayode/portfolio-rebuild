@@ -58,3 +58,22 @@
   color: black;
 }
 
+@media (max-width: 800px) {
+  .main-header{
+    padding-inline:3%; 
+    padding-right:0;
+  }
+  .nav-contact{
+    display:none;
+  }
+ .navigation{
+  gap:20px;
+  font-size:12px;
+ }
+ .inner-nav{
+  min-height:64px;
+}
+.logo-text{
+  font-size:26px;
+}
+}

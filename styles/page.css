@@ -93,6 +93,7 @@ body{
   gap:20px;
   align-items:center;
   margin-top:15px;
+  flex-wrap: wrap;
 }
 .hero-button-one{
   font-family: "EB Garamond", serif;
@@ -196,7 +197,46 @@ body{
 }
 
 @media (max-width: 800px) {
+  .hero{
+    padding-inline:5%;
+    grid-template-columns: 1fr;
+    padding-top:30px;
+    gap:30px;
+  }
+  .hero-left .top-line {
+    margin-bottom: 20px;
+  }
+  .hero-top-text{
+    font-size:22px;
+  }
   .hero-text {
     font-size: 48px;
+  }
+  .hero-subtext{
+    font-size:20px;
+  }
+  .button-container {
+  gap:14px;
+  flex-wrap: wrap;
+}
+  .hero-button-one,
+  .hero-button-two{
+    padding-inline:14px;
+    gap:16px;
+  }
+  .hero-button-one,
+  .hero-button-two,
+  .hero-button-three{
+     font-size:15px;
+     white-space:nowrap;
+  }
+
+  .potrait-image{
+    width:60%;
+    margin-top:0;
+  }
+  .hero-right{
+    justify-content:center;
+    padding-bottom:60px;
   }
 }
