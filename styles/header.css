@@ -1,13 +1,11 @@
 .main-header{
   position: sticky; 
-	flex-direction: row;
   top:0;
   right:0;
   left:0;
   background-color: #F8F7F3;
   z-index: 100;
   border-bottom: 1px solid rgb(231, 230, 230);
-  padding-inline:13%;
 }
 .main-header a {
   text-decoration: none;
@@ -22,6 +20,7 @@
   justify-content: space-between;
   min-height:82px;
   gap:24px;
+
 }
 .logo-text{
   font-size:30px;
@@ -59,19 +58,17 @@
 }
 
 @media (max-width: 800px) {
-  .main-header{
-    padding-inline:3%; 
-    padding-right:0;
-  }
   .nav-contact{
     display:none;
   }
  .navigation{
   gap:20px;
   font-size:12px;
+  margin-right: 0;
  }
  .inner-nav{
   min-height:64px;
+  gap:12px;
 }
 .logo-text{
   font-size:26px;

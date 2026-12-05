@@ -1,19 +1,13 @@
 body{
   margin:0;
-  background-color: #f8f7f3;
-  background-image:
-    linear-gradient(rgba(34, 37, 34, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(34, 37, 34, 0.045) 1px, transparent 1px);
-  background-size: 56px 56px;
-  background-position: center top;
 }
 
 .hero{
   display:grid;
   grid-template-columns: 1.95fr 1fr;
-  padding-inline: 13%;
   gap:40px;
-  padding-top:60px;
+  padding-block:60px;
+  
 }
 .hero-left p,
 .hero-left h1 {
@@ -198,7 +192,6 @@ body{
 
 @media (max-width: 800px) {
   .hero{
-    padding-inline:5%;
     grid-template-columns: 1fr;
     padding-top:30px;
     gap:30px;

@@ -1,0 +1,13 @@
+.container{
+  width:90%;
+  max-width: 1248px;
+  margin-inline:auto;
+}
+.grid-background{
+  background-color: #f8f7f3;
+  background-image:
+    linear-gradient(rgba(34, 37, 34, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 37, 34, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+  background-position: center top;
+}
