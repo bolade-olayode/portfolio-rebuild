@@ -1,3 +1,11 @@
+:root{
+  --background-color:#f8f7f3;
+  --accent-color:#344cdd;
+  --primary-text:#222522;
+  --secondary-text:#505550;
+  --indicator-color:#34734f;
+
+}
 .container{
   width:90%;
   max-width: 1248px;
