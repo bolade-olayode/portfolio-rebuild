@@ -1,4 +1,8 @@
 :root{
+  --primary-font: "EB Garamond", serif;
+  --secondary-font: "IBM Plex Mono", monospace;
+  --tertiary-font: "Archivo", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
   --background-color:#f8f7f3;
   --accent-color:#344cdd;
   --primary-text:#222522;
